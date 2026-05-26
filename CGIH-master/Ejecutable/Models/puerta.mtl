@@ -1,0 +1,25 @@
+# Blender 5.1.1 MTL File: 'muros.blend'
+# www.blender.org
+
+newmtl Door
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Door_R_color.png
+map_Ns Door_R_roughness.png
+map_refl Door_R_metallic.png
+map_d Door_R_color.png
+map_Bump -bm 1.000000 Door_R_normal.png
+
+newmtl Wall01
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Wall.001_color.png
+map_Ns Wall.001_roughness.png
+map_d Wall.001_color.png
+map_Bump -bm 1.000000 Wall.001_normal.png

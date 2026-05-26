@@ -1,0 +1,13 @@
+newmtl Material__piedra
+	Ns 50.0000          // Aumentamos el brillo
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.2000 0.2000 0.2000 // Color ambiental un poco más oscuro
+	Kd 0.6000 0.6000 0.6000 // Color difuso más claro para resaltar el gris
+	Ks 0.2000 0.2000 0.2000 // Añadimos color especular para reflejos de luz
+	Ke 0.0000 0.0000 0.0000
+	piedra.jpg   
+	piedra.jpg   

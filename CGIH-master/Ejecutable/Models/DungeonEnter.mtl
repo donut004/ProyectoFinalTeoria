@@ -1,0 +1,24 @@
+# Blender 5.1.1 MTL File: 'DungeonEnter.blend'
+# www.blender.org
+
+newmtl Dark
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000350 0.000350 0.000350
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl moss_covered_rock
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd dungeon_enter_albedo.png
+map_Ns dungeon_enter_roughness.png
+map_Bump dungeon_enter_normal.png
